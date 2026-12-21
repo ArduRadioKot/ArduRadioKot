@@ -11,6 +11,17 @@ Computer Science student at Sirius University. Founder of FrogeeSoft.
 
 I'm a Computer Science student at Sirius University and the founder of [FrogeeSoft](https://frogeesoft.ru). I work on AI, robotics, embedded systems, and software products, combining research with practical engineering.
 
+## Tech Stack
+
+**Languages & Software Engineering**
+
+<img src="https://skillicons.dev/icons?i=python,cpp,c,js,ts,swift,react,electron,fastapi,flask,nodejs,postgres&perline=13" height="40" />
+
+**AI, Robotics & Engineering**
+
+<img src="https://skillicons.dev/icons?i=pytorch,opencv,sklearn,ros,arduino,docker,git,linux&perline=10" height="40" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="40" height="40" alt="NumPy" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="40" height="40" alt="Pandas" />
+
 ## Education & Experience
 
 - **Sirius University** | Computer Science & Mathematics (2026 - Present)
@@ -22,7 +33,6 @@ I'm a Computer Science student at Sirius University and the founder of [FrogeeSo
 - **Central University** | AI Summer School (2026)
 
 More about my experience and education on my [personal website](https://alex-fgdev.ru/?lang=en).
-
 
 ## Featured Projects
 
@@ -36,17 +46,6 @@ Explore more projects on my [portfolio](https://alex-fgdev.ru/?lang=en) and the 
 - **PathPack** | LLM context optimization and efficient information representation.
 - **VOSTOK-612** | ML-based configuration selection for small nuclear power plants.
   
-## Tech Stack
-
-**Languages & Software Engineering**
-
-<img src="https://skillicons.dev/icons?i=python,cpp,c,js,ts,swift,react,electron,fastapi,flask,nodejs,postgres&perline=13" height="40" />
-
-**AI, Robotics & Engineering**
-
-<img src="https://skillicons.dev/icons?i=pytorch,opencv,sklearn,ros,arduino,docker,git,linux&perline=10" height="40" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="40" height="40" alt="NumPy" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="40" height="40" alt="Pandas" />
-
 ## GitHub Statistics
 
 <div align="center">

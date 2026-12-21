@@ -1,102 +1,105 @@
-# Hi, I'm ArduRadiokot, a developer 
+# Hey, I'm ArduRadioKot! 👋
 
----
+### AI/ML | Robotics | Embedded Systems | Software Engineering
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=arduradiokot" />
-</p>
+**Computer Science student at Sirius University & Founder of FrogeeSoft**
 
----
+[![Portfolio](https://img.shields.io/badge/Portfolio-00C4AA?style=for-the-badge&logo=googlechrome&logoColor=white)](https://alex-fgdev.ru/?lang=en)
+[![FrogeeSoft](https://img.shields.io/badge/FrogeeSoft-181717?style=for-the-badge)](https://frogeesoft.ru/?lang=en)
+[![Email](https://img.shields.io/badge/Email-181717?style=for-the-badge&logo=gmail&logoColor=white)](mailto:frogeesoft.team@gmail.com)
+[![Followers](https://img.shields.io/github/followers/ArduRadioKot?style=for-the-badge&logo=github&color=00C4AA)](https://github.com/ArduRadioKot?tab=followers)
 
 ## About Me
 
-- 🖥️ Portfolio: [My Website](alex-fgdev.ru)  
-- ✉️ Contact: [frogeesoft.team@gmail.com](mailto:frogeesoft.team@gmail.com)  
-- 🧠 Currently learning new technologies  
-- 🤝 Open to collaboration  
-- ⚡ Passionate about good design  
+I'm a software developer and engineering student interested in artificial intelligence, robotics, embedded systems, and applied mathematics.
 
-<p>
-  <a href="https://www.github.com/ArduRadioKot" target="_blank">
-    <img src="https://img.shields.io/github/followers/ArduRadioKot?logo=github&style=for-the-badge&color=0891b2&labelColor=1c1917"/>
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=arduradiokot&label=Profile%20views&color=0e75b6&style=flat"/>
-</p>
+I enjoy working across the entire engineering process, from mathematical models and algorithms to electronic circuits and complete software products.
 
----
+At [FrogeeSoft](https://frogeesoft.ru/?lang=en), I develop independent software and hardware products, open-source tools, and AI-powered applications.
 
-## Skills
+**Research interests:** Computer Vision, Physical AI, Neural Interfaces, Large Language Models, and Applied Mathematics.
 
-<p>
-  <a href="https://docs.microsoft.com/en-us/cpp/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/c-colored.svg" width="36" /></a>
-  <a href="https://docs.microsoft.com/en-us/cpp/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg" width="36" /></a>
-  <a href="https://www.python.org/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" /></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" /></a>
-  <a href="https://developer.apple.com/swift/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/swift-colored.svg" width="36" /></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" /></a>
-  <a href="https://reactjs.org/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="36" /></a>
-  <a href="https://www.w3.org/TR/CSS/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" /></a>
-  <a href="https://expressjs.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/express-colored.svg" width="36" /></a>
-  <a href="https://www.arduino.cc/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/arduino-colored.svg" width="36" /></a>
-  <a href="https://www.blender.org/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/blender-colored.svg" width="36" /></a>
-  <a href="https://www.tensorflow.org/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tensorflow-colored.svg" width="36" /></a>
-  <a href="https://www.ros.org/"><img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/ros.svg" width="36" /></a>
-</p>
+## Featured Projects
 
----
+### [FG-Track](https://fgtrack.ru)
 
-## 🛠 Tools
+A snowboard-mounted motion tracking device with jump detection, rotation analysis, and real-time mobile telemetry.
+**Technologies:** Embedded C++, BLE, IMU, React Native
 
-<p>
-  <a href="https://code.visualstudio.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode.svg" width="36" /></a>
-  <a href="#"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/xcode.svg" width="36" /></a>
-</p>
+### [Yandex Topology](https://bigchallenges.ru/topologies)
 
----
+A system for automated warehouse topology generation, floor plan analysis, and spatial optimization for robotic infrastructure.
+**Technologies:** Python, Computer Vision, Optimization Algorithms
 
-## 📦 Projects
+### Neuro Robotics
 
-- [**ForgeeCodeIDE**](https://github.com/ArduRadioKot/ForgeeCodeIDE) — Lightweight code editor for FrogeeSoft  
-- [**FrogeeEngine**](https://github.com/ArduRadioKot/FrogeeEngine) — Game engine for CH32V003 portable console  
-- [**FrogeeCore**](https://github.com/ArduRadioKot/FrogeeCore) — Platform for IoT & embedded development  
+A research project exploring robotic control through brain-computer interfaces, with a focus on translating neural signals into robotic actions.
+**Research areas:** Brain-Computer Interfaces, Biosignal Processing, Robotics
 
----
+Explore more projects on my [portfolio](https://alex-fgdev.ru/?lang=en) and the [FrogeeSoft website](https://frogeesoft.ru/?lang=en).
 
-## Statistics
+## Research & Scientific Projects
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=arduradiokot&theme=dark" />
-</p>
+- **PathPack:** Research on large language models, context optimization, and efficient information representation.
+- **VOSTOK-612:** Research on machine learning methods for selecting suitable configurations of small nuclear power plants based on regional and environmental conditions.
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=arduradiokot&show_icons=true&theme=dark&include_all_commits=true"/>
-</p>
+## Tech Stack
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=arduradiokot&layout=compact&theme=dark"/>
-</p>
+### Languages & Software Engineering
 
----
+<img src="https://skillicons.dev/icons?i=python,cpp,c,js,ts,swift,react,electron,fastapi,flask,nodejs,postgres,sqlite&perline=8" height="90" alt="Languages and Software Engineering" />
 
-## 🔥 Streak Stats
+### AI & Data Science
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=arduradiokot&theme=dark"/>
-</p>
+<img src="https://skillicons.dev/icons?i=pytorch,opencv,sklearn" height="40" alt="AI Frameworks" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="40" height="40" alt="NumPy" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="40" height="40" alt="Pandas" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" width="40" height="40" alt="Jupyter" /> <img src="https://cdn.simpleicons.org/ultralytics/00C4AA" width="40" height="40" alt="Ultralytics YOLO" />
 
----
+### Robotics & Engineering Tools
 
-## Support Me
+<img src="https://skillicons.dev/icons?i=ros,arduino" height="40" alt="Robotics" /> <img src="https://skillicons.dev/icons?i=git,docker,linux,apple,githubactions" height="40" alt="Development Tools" />
 
-<p align="center">
-  <a href="https://www.ko-fi.com/froggyteam">
-    <img src="https://storage.ko-fi.com/cdn/kofi2.png?v=3" width="150"/>
-  </a>
-</p>
+## Education & Experience
 
----
+- **Sirius University** | Computer Science & Mathematics (2026 - Present)
+- **FrogeeSoft** | Founder & Developer (2026 - Present)
+- **Rosatom** | Software Development Intern, Educational Platforms (2026 - Present)
+- **Yandex Lyceum** | AI & Robotics (2026 - Present)
+- **Yandex** | Intern, Robotics & Warehouse Automation (2025)
+- **Geoscan** | Intern, Computer Vision & UAV-based Infrastructure Inspection (2025)
+- **Central University** | AI Summer School (2026)
 
-## 💬 Final Note
+More about my experience and education on my [personal website](https://alex-fgdev.ru/?lang=en).
 
-Thanks for visiting my profile!  
-If you have ideas or want to collaborate — feel free to reach out 🚀
+## Achievements
+
+| Competition | Result | Year |
+|---|---|---|
+| Big Challenges | 🥇 Winner | 2025 |
+| Sputnik | 🏆 Winner | 2026 |
+| All-Russian School Olympiad in Informatics | 🥈 Regional Prize Winner | 2026 |
+| All-Russian School Olympiad in Technology | 🥈 Regional Prize Winner | 2026 |
+
+## GitHub Statistics
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=ArduRadioKot&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github&include_all_commits=true&title_color=00C4AA&icon_color=00C4AA"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArduRadioKot&layout=compact&theme=github_dark&hide_border=true&title_color=00C4AA&langs_count=8"/>
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=ArduRadioKot&theme=github-dark-blue&hide_border=true&ring=00C4AA&fire=00C4AA&currStreakLabel=00C4AA"/>
+
+
+
+</div>
+
+## Support My Work
+
+If you find my projects useful, consider supporting their development.
+
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://www.ko-fi.com/froggyteam)
+
+I'm open to collaboration on open-source software, scientific research, robotics, and engineering projects.
+
+![Profile Views](https://komarev.com/ghpvc/?username=ArduRadioKot&color=00C4AA&style=flat-square&label=Profile+Views)

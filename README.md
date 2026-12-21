@@ -10,6 +10,13 @@ Working at the intersection of AI, research, and engineering.
 [![Email](https://img.shields.io/badge/Email-181717?style=flat-square&logo=gmail&logoColor=white)](mailto:frogeesoft.team@gmail.com)
 ![Profile Views](https://komarev.com/ghpvc/?username=ArduRadioKot&color=181717&style=flat-square&label=Profile+Views)
 
+
+## Tech Stack
+
+<img src="https://skillicons.dev/icons?i=python,cpp,c,js,ts,swift,react,electron,fastapi,postgres&perline=10" height="40" alt="Languages and Frameworks" />
+
+<img src="https://skillicons.dev/icons?i=pytorch,opencv,sklearn,ros,arduino,docker,git,linux&perline=10" height="40" alt="AI and Engineering" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="40" height="40" alt="NumPy" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="40" height="40" alt="Pandas" />
+
 ## Projects & Research
 
 **Engineering**
@@ -31,17 +38,13 @@ Working at the intersection of AI, research, and engineering.
 - **Geoscan** | Computer Vision Intern (2025)
 - **Central University** | AI Summer School (2026)
 
-## Tech Stack
-
-<img src="https://skillicons.dev/icons?i=python,cpp,c,js,ts,swift,react,electron,fastapi,postgres&perline=10" height="40" alt="Languages and Frameworks" />
-
-<img src="https://skillicons.dev/icons?i=pytorch,opencv,sklearn,ros,arduino,docker,git,linux&perline=10" height="40" alt="AI and Engineering" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="40" height="40" alt="NumPy" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="40" height="40" alt="Pandas" />
-
 ## GitHub Statistics
 
 <div align="center">
   <img height="160" src="https://github-readme-stats.vercel.app/api?username=ArduRadioKot&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" />
   <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArduRadioKot&layout=compact&theme=github_dark&hide_border=true&langs_count=6" />
+  <br />
+  <img src="https://streak-stats.demolab.com?user=ArduRadioKot&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
 </div>
 
 ## Support My Work

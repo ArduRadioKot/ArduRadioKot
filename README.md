@@ -11,38 +11,20 @@
 
 ## About Me
 
-I'm a software developer and engineering student interested in artificial intelligence, robotics, embedded systems, and applied mathematics.
-
-I enjoy working across the entire engineering process, from mathematical models and algorithms to electronic circuits and complete software products.
-
-At [FrogeeSoft](https://frogeesoft.ru/?lang=en), I develop independent software and hardware products, open-source tools, and AI-powered applications.
-
-**Research interests:** Computer Vision, Physical AI, Neural Interfaces, Large Language Models, and Applied Mathematics.
+I'm a Computer Science student at Sirius University and the founder of [FrogeeSoft](https://frogeesoft.ru). I work on AI, robotics, embedded systems, and software products, combining research with practical engineering.
 
 ## Featured Projects
 
-### [FG-Track](https://fgtrack.ru)
-
-A snowboard-mounted motion tracking device with jump detection, rotation analysis, and real-time mobile telemetry.
-**Technologies:** Embedded C++, BLE, IMU, React Native
-
-### [Yandex Topology](https://bigchallenges.ru/topologies)
-
-A system for automated warehouse topology generation, floor plan analysis, and spatial optimization for robotic infrastructure.
-**Technologies:** Python, Computer Vision, Optimization Algorithms
-
-### Neuro Robotics
-
-A research project exploring robotic control through brain-computer interfaces, with a focus on translating neural signals into robotic actions.
-**Research areas:** Brain-Computer Interfaces, Biosignal Processing, Robotics
+- **[FG-Track](https://fgtrack.ru)** | Snowboard motion tracking and sports analytics.
+- **[Yandex Topology](https://bigchallenges.ru/topologies)** | Automated warehouse layout planning and optimization.
+- **Neuro Robotics** | Robotic control through brain-computer interfaces.
 
 Explore more projects on my [portfolio](https://alex-fgdev.ru/?lang=en) and the [FrogeeSoft website](https://frogeesoft.ru/?lang=en).
 
-## Research & Scientific Projects
-
-- **PathPack:** Research on large language models, context optimization, and efficient information representation.
-- **VOSTOK-612:** Research on machine learning methods for selecting suitable configurations of small nuclear power plants based on regional and environmental conditions.
-
+## Research
+- **PathPack** | LLM context optimization and efficient information representation.
+- **VOSTOK-612** | ML-based configuration selection for small nuclear power plants.
+  
 ## Tech Stack
 
 ### Languages & Software Engineering

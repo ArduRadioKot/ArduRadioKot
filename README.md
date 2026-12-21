@@ -51,15 +51,6 @@ Explore more projects on my [portfolio](https://alex-fgdev.ru/?lang=en) and the 
 
 More about my experience and education on my [personal website](https://alex-fgdev.ru/?lang=en).
 
-## Achievements
-
-| Competition | Result | Year |
-|---|---|---|
-| Big Challenges | 🥇 Winner | 2025 |
-| Sputnik | 🏆 Winner | 2026 |
-| All-Russian School Olympiad in Informatics | 🥈 Regional Prize Winner | 2026 |
-| All-Russian School Olympiad in Technology | 🥈 Regional Prize Winner | 2026 |
-
 ## GitHub Statistics
 
 <div align="center">

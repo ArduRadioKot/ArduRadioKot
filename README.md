@@ -3,8 +3,7 @@
 **AI/ML | Robotics | Embedded Systems**
 
 Computer Science student at Sirius University and founder of FrogeeSoft.
-Working at the intersection of AI, research, and engineering.
-
+Building intelligent systems, conducting research, and developing software and hardware products.
 [![Portfolio](https://img.shields.io/badge/Portfolio-181717?style=flat-square&logo=googlechrome&logoColor=white)](https://alex-fgdev.ru/?lang=en)
 [![FrogeeSoft](https://img.shields.io/badge/FrogeeSoft-181717?style=flat-square&logo=github&logoColor=white)](https://frogeesoft.ru/?lang=en)
 [![Email](https://img.shields.io/badge/Email-181717?style=flat-square&logo=gmail&logoColor=white)](mailto:frogeesoft.team@gmail.com)
@@ -39,6 +38,8 @@ Working at the intersection of AI, research, and engineering.
 - **Yandex** | Robotics & Automation Intern (2025)
 - **Geoscan** | Computer Vision Intern (2025)
 - **Central University** | AI Summer School (2026)
+
+[More about my experience ↗](https://alex-fgdev.ru/?lang=en)
 
 ## GitHub Statistics
 

@@ -28,6 +28,8 @@ Working at the intersection of AI, research, and engineering.
 - **PathPack** | LLM context optimization.
 - **VOSTOK-612** | ML-based small nuclear power plant configuration.
 
+[View full portfolio ↗](https://alex-fgdev.ru/?lang=en)
+
 ## Education & Experience
 
 - **Sirius University** | Computer Science & Mathematics (2026 - Present)

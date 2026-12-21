@@ -4,6 +4,7 @@
 
 Computer Science student at Sirius University and founder of FrogeeSoft.
 Building intelligent systems, conducting research, and developing software and hardware products.
+
 [![Portfolio](https://img.shields.io/badge/Portfolio-181717?style=flat-square&logo=googlechrome&logoColor=white)](https://alex-fgdev.ru/?lang=en)
 [![FrogeeSoft](https://img.shields.io/badge/FrogeeSoft-181717?style=flat-square&logo=github&logoColor=white)](https://frogeesoft.ru/?lang=en)
 [![Email](https://img.shields.io/badge/Email-181717?style=flat-square&logo=gmail&logoColor=white)](mailto:frogeesoft.team@gmail.com)

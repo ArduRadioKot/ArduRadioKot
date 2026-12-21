@@ -1,14 +1,12 @@
 # Hey, I'm ArduRadioKot! 👋
+**AI/ML | Robotics | Embedded Systems**
 
-### AI/ML | Robotics | Embedded Systems | Software Engineering
+Computer Science student at Sirius University. Founder of FrogeeSoft.
 
-**Computer Science student at Sirius University & Founder of FrogeeSoft**
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-00C4AA?style=for-the-badge&logo=googlechrome&logoColor=white)](https://alex-fgdev.ru/?lang=en)
-[![FrogeeSoft](https://img.shields.io/badge/FrogeeSoft-181717?style=for-the-badge)](https://frogeesoft.ru/?lang=en)
-[![Email](https://img.shields.io/badge/Email-181717?style=for-the-badge&logo=gmail&logoColor=white)](mailto:frogeesoft.team@gmail.com)
-[![Followers](https://img.shields.io/github/followers/ArduRadioKot?style=for-the-badge&logo=github&color=00C4AA)](https://github.com/ArduRadioKot?tab=followers)
-
+[![Portfolio](https://img.shields.io/badge/Portfolio-181717?style=flat-square&logo=googlechrome&logoColor=white)](https://alex-fgdev.ru/?lang=en)
+[![FrogeeSoft](https://img.shields.io/badge/FrogeeSoft-181717?style=flat-square&logo=github&logoColor=white)](https://frogeesoft.ru/?lang=en)
+[![Email](https://img.shields.io/badge/Email-181717?style=flat-square&logo=gmail&logoColor=white)](mailto:frogeesoft.team@gmail.com)
+![Profile Views](https://komarev.com/ghpvc/?username=ArduRadioKot&color=181717&style=flat-square&label=Profile+Views)
 ## About Me
 
 I'm a Computer Science student at Sirius University and the founder of [FrogeeSoft](https://frogeesoft.ru). I work on AI, robotics, embedded systems, and software products, combining research with practical engineering.
@@ -73,4 +71,3 @@ If you find my projects useful, consider supporting their development.
 
 I'm open to collaboration on open-source software, scientific research, robotics, and engineering projects.
 
-![Profile Views](https://komarev.com/ghpvc/?username=ArduRadioKot&color=00C4AA&style=flat-square&label=Profile+Views)

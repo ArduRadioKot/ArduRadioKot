@@ -13,6 +13,19 @@
 
 I'm a Computer Science student at Sirius University and the founder of [FrogeeSoft](https://frogeesoft.ru). I work on AI, robotics, embedded systems, and software products, combining research with practical engineering.
 
+## Education & Experience
+
+- **Sirius University** | Computer Science & Mathematics (2026 - Present)
+- **FrogeeSoft** | Founder & Developer (2026 - Present)
+- **Rosatom** | Software Development Intern, Educational Platforms (2026 - Present)
+- **Yandex Lyceum** | AI & Robotics (2026 - Present)
+- **Yandex** | Intern, Robotics & Warehouse Automation (2025)
+- **Geoscan** | Intern, Computer Vision & UAV-based Infrastructure Inspection (2025)
+- **Central University** | AI Summer School (2026)
+
+More about my experience and education on my [personal website](https://alex-fgdev.ru/?lang=en).
+
+
 ## Featured Projects
 
 - **[FG-Track](https://fgtrack.ru)** | Snowboard motion tracking and sports analytics.
@@ -27,29 +40,14 @@ Explore more projects on my [portfolio](https://alex-fgdev.ru/?lang=en) and the 
   
 ## Tech Stack
 
-### Languages & Software Engineering
+**Languages & Software Engineering**
 
-<img src="https://skillicons.dev/icons?i=python,cpp,c,js,ts,swift,react,electron,fastapi,flask,nodejs,postgres,sqlite&perline=8" height="90" alt="Languages and Software Engineering" />
+<img src="https://skillicons.dev/icons?i=python,cpp,c,js,ts,swift,react,electron,fastapi,flask,nodejs,postgres&perline=13" height="40" />
 
-### AI & Data Science
+**AI, Robotics & Engineering**
 
-<img src="https://skillicons.dev/icons?i=pytorch,opencv,sklearn" height="40" alt="AI Frameworks" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="40" height="40" alt="NumPy" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="40" height="40" alt="Pandas" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" width="40" height="40" alt="Jupyter" /> <img src="https://cdn.simpleicons.org/ultralytics/00C4AA" width="40" height="40" alt="Ultralytics YOLO" />
-
-### Robotics & Engineering Tools
-
-<img src="https://skillicons.dev/icons?i=ros,arduino" height="40" alt="Robotics" /> <img src="https://skillicons.dev/icons?i=git,docker,linux,apple,githubactions" height="40" alt="Development Tools" />
-
-## Education & Experience
-
-- **Sirius University** | Computer Science & Mathematics (2026 - Present)
-- **FrogeeSoft** | Founder & Developer (2026 - Present)
-- **Rosatom** | Software Development Intern, Educational Platforms (2026 - Present)
-- **Yandex Lyceum** | AI & Robotics (2026 - Present)
-- **Yandex** | Intern, Robotics & Warehouse Automation (2025)
-- **Geoscan** | Intern, Computer Vision & UAV-based Infrastructure Inspection (2025)
-- **Central University** | AI Summer School (2026)
-
-More about my experience and education on my [personal website](https://alex-fgdev.ru/?lang=en).
+<img src="https://skillicons.dev/icons?i=pytorch,opencv,sklearn,ros,arduino,docker,git,linux&perline=10" height="40" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="40" height="40" alt="NumPy" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="40" height="40" alt="Pandas" />
 
 ## GitHub Statistics
 
